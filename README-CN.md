@@ -140,7 +140,6 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Muse Spark Open | Meta 的开放权重多模态模型，面向编程和长程智能体任务，支持 100 万 token 上下文。可通过多种推理引擎本地部署，官方展示两台各 512GB 统一内存的 M5 Ultra Mac Studio 配合 MLX 运行，硬件门槛仍较高。采用**有限商业条款的 Muse Model License**，并非 MIT 或 Apache-2.0；部分商业 API 转售需另行签约，也可通过合作平台调用托管 API。 | [Hugging Face](https://huggingface.co/collections/meta-models/muse-spark-open)<br>[官方介绍](https://research.meta.ai/blog/muse-spark-open) | 权重免费／API 付费，商业许可有限制 |
 | Llama 4 | Meta 开源多模态模型系列——生态与部署支持最成熟的选择。MoE 版本从 Scout（1000 万 token 上下文）到 Maverick（400B 总参 / 17B 激活）；支持文本与图像输入。 |[GitHub](https://github.com/meta-llama/llama-models) ![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/llama-models?style=social)| 免费 |
 | Qwen3 / Qwen3.8 | 阿里云通义千问开源 LLM/VLM 系列——目前最完整的开源模型谱系，编码、多语言和智能体场景全面。Qwen3.8 新增稠密视觉语言模型（图像/视频输入）和低成本高吞吐的 **Qwen3.8-Flash-Next**。 | [GitHub](https://github.com/QwenLM/Qwen3) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenLM/Qwen3?style=social) [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-27B) | 免费 |
-| ChatGLM2-6B | 中英双语对话模型 ChatGLM-6B 的第二代版本 | [GitHub](https://github.com/zai-org/ChatGLM2-6B) ![GitHub Repo stars](https://img.shields.io/github/stars/zai-org/ChatGLM2-6B?style=social)| 免费|
 | Phi-4 | 微软开源的小型语言模型（SLM）系列——以小体积、高效部署见长，覆盖端侧与云端场景。包含通用、推理、多模态和视觉版本（如 Phi-4-mini、Phi-4、Phi-4-multimodal、Phi-4-reasoning-vision）。 | [GitHub](https://github.com/microsoft/PhiCookBook) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PhiCookBook?style=social) | 免费 |
 
 ### 大语言模型排行榜
@@ -210,7 +209,6 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Kodus | 开源代码审查智能体。 | [GitHub](https://github.com/kodustech/kodus-ai/) ![GitHub Repo stars](https://img.shields.io/github/stars/kodustech/kodus-ai?style=social) | 免费/付费 |
 | AI-Codereview-Gitlab | 基于大模型(DeepSeek, OpenAI等)的 GitLab 自动代码审查工具；支持钉钉/企业微信/飞书推送消息和生成日报；支持Docker部署；可视化 Dashboard。 | [GitHub](https://github.com/sunmh207/AI-Codereview-Gitlab) ![GitHub Repo stars](https://img.shields.io/github/stars/sunmh207/AI-Codereview-Gitlab?style=social) | 免费 |
 | code-review-graph | 基于 Tree-sitter 构建代码结构图并增量追踪变更，通过 MCP 为 AI 编程助手提供精准的代码审查上下文，减少重复读取整个代码库。 | [GitHub](https://github.com/tirth8205/code-review-graph) ![GitHub Repo stars](https://img.shields.io/github/stars/tirth8205/code-review-graph?style=social) | 免费 |
-| dbForge AI Assistant | AI 驱动的 SQL 代码生成、优化与排错工具——面向开发者、DBA 和分析师。 | [URL](https://www.devart.com/dbforge/ai-assistant/) | 付费/免费试用 |
 | scalene | 高性能、高精度的 Python CPU/GPU/内存分析器，附带 AI 驱动的优化建议。 | [GitHub](https://github.com/plasma-umass/scalene) ![GitHub Repo stars](https://img.shields.io/github/stars/plasma-umass/scalene?style=social) | 免费 |
 | OpenChamber | OpenCode AI agent 的桌面/网页图形界面。在 OpenCode 之上提供会话管理、diff 查看和工作区控制。 | [URL](https://openchamber.dev) [GitHub](https://github.com/openchamber/openchamber) ![GitHub Repo stars](https://img.shields.io/github/stars/openchamber/openchamber?style=social) | 免费 |
 | Happy Coder | Codex和Claude Code的移动端和Web客户端，支持实时语音、加密和全功能 | [URL](https://happy.engineering) [GitHub](https://github.com/slopus/happy) ![GitHub Repo stars](https://img.shields.io/github/stars/slopus/happy?style=social) | 免费 |
@@ -225,6 +223,8 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | AGENTS.md | 专门为 AI 编程智能体设计的代码库文档开放标准。通过提供结构化的上下文、指令和约束条件，帮助智能体更高效、更安全地工作。 | [GitHub](https://github.com/agentsmd/agents.md) ![GitHub Repo stars](https://img.shields.io/github/stars/agentsmd/agents.md?style=social) | 免费 |
 | Spec Kit | GitHub 开源的规格驱动开发（Spec-Driven Development）工具包。提供 `specify` CLI 以及 /speckit.specify、/speckit.plan、/speckit.implement 等斜杠命令，与 30+ AI 编程智能体集成，将产品需求规格转化为可执行的实现计划。 | [GitHub](https://github.com/github/spec-kit) ![GitHub Repo stars](https://img.shields.io/github/stars/github/spec-kit?style=social) | 免费 |
 | musistudio/claude-code-router | 一个强大的路由工具，可将Claude Code请求路由到不同模型并自定义任何请求。支持多提供商路由、请求/响应转换、动态模型切换、CLI模型管理和GitHub Actions integration。 |[GitHub](https://github.com/musistudio/claude-code-router) ![GitHub Repo stars](https://img.shields.io/github/stars/musistudio/claude-code-router?style=social)|免费|
+| CLI Printing Press | 开源生成器，可为任意 API 生成面向 Agent 的 Go 命令行工具，并同时生成 Claude Code Skill 和 MCP 服务器。支持官方文档、OpenAPI 规范，也能从浏览器流量中捕获网站未公开的 API。生成前会先研究该 API 已有的社区 CLI 和 MCP 服务器。生成的 CLI 会把数据同步到本地 SQLite，支持离线搜索、组合查询，所有命令都支持 `--json` 输出。通过 Claude Code 或 Codex 中的 `/printing-press <api>` Skill 使用，需要本地安装 Go。 | [URL](https://printingpress.dev) [GitHub](https://github.com/mvanhorn/cli-printing-press) ![GitHub Repo stars](https://img.shields.io/github/stars/mvanhorn/cli-printing-press?style=social) | 免费 |
+| TestMu AI Test Manager | TestMu AI（原 LambdaTest）推出的 AI 原生测试用例管理工具：可根据文本、Jira 工单、PDF、图片、音频或视频生成结构化测试用例（含步骤、预期结果和优先级）；可将测试与 Jira、Azure DevOps、GitHub、GitLab 中的缺陷、需求和功能关联；支持从 TestRail、Zephyr、Xray、qTest 迁移。 | [URL](https://www.testmuai.com/test-manager/) | 免费/付费 |
 
 ### Agent 工作台与协作
 
@@ -351,6 +351,8 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | OmniRoute | 可自托管的 AI 网关，跨 36+ 提供商实现 4 层自动回退路由。OpenAI 兼容 API，带配额跟踪和免费档零成本回退。 | [GitHub](https://github.com/diegosouzapw/OmniRoute) ![GitHub Repo stars](https://img.shields.io/github/stars/diegosouzapw/OmniRoute?style=social) | 免费 |
 | IMA |腾讯推出的 AI 智能工作台，集成搜索、阅读、写作、知识库管理等功能。搜索覆盖微信公众号文章，支持上传本地文件、公众号文章或网页链接构建个人知识库。内置模型支持 DeepSeek-V4-Flash、GLM-5.3 和混元 Hy4 preview。|[URL](https://ima.qq.com/) |免费|
 | Jev 聊天助手 | 开源安卓聊天辅助决策工具。回复前先读当前聊天、判断对方意图和风险，起草候选回复并一键填进输入框，发不发由你。国内版支持 QQ、飞书、X、WhatsApp；同仓库另有英文海外版。与上述聊天 App 无官方关联。MIT。 | [GitHub](https://github.com/jev-chat/jev-chat-jarvis) ![GitHub Repo stars](https://img.shields.io/github/stars/jev-chat/jev-chat-jarvis?style=social) | 免费，需自备 API Key |
+| Open WebUI | 流行的开源自托管 AI 界面，可对接 Ollama 及 OpenAI 兼容后端。功能丰富：RAG 文档对话、联网搜索、语音/视频通话、图像生成、Pipeline 扩展，以及带角色权限的多用户管理。 | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | 免费 |
+| Langfuse | 开源 LLM 工程平台，用于追踪、评估和调试 AI 应用，在可观测性之上提供提示词管理、数据集与评估工作流。可自托管，也可使用托管云服务。 | [GitHub](https://github.com/langfuse/langfuse) ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social) [URL](https://langfuse.com/) | 免费/付费 |
 
 ### 办公协作 CLI / MCP
 | 名称 | 说明 | 链接 | 费用 |
@@ -445,7 +447,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 ### 大语言模型训练与评估平台
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| FastChat | 用于训练、服务和评估大型语言模型的开放平台。Vicuna 和 Chatbot Arena（2024 年 9 月更名 LMArena，2026 年 1 月再更名 Arena）的发布仓库。注意：自 2024 年 2 月 v0.2.36 后无新版本发布。| [GitHub](https://github.com/lm-sys/FastChat) ![GitHub Repo stars](https://img.shields.io/github/stars/lm-sys/FastChat?style=social)| Free |
+| Unsloth | 开源的 LLM 快速微调与强化学习库——通过手工优化的算子内核降低显存占用和训练时间，支持 Llama、Qwen、DeepSeek 等主流开源模型，提供免费入门 Notebook。 | [GitHub](https://github.com/unslothai/unsloth) ![GitHub Repo stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social) [URL](https://unsloth.ai/) | 免费 |
 
 ### LLM 推理与部署
 | 名称 | 说明 | 链接 | 费用 |
@@ -455,6 +457,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | DeepInfer | 🌱 DeepSeek 开源的生产级推理框架，也是驱动 DeepSeek 线上大规模服务的底层引擎——支撑 DeepSeek-V4.1-Flash 高吞吐、低延迟推理。集成 FlashMLA / DeepGEMM / DeepEP / TileLang 等自研算子，具备 DSpark 推测解码、SWA 有界重放、异步调度、批次不变/确定性采样与结构化输出。支持 NVIDIA SM100（Blackwell）与华为昇腾 950。早期版本：当前仅离线推理，完整 KV cache 与 Prefill/Decode 分离尚未打包，且仅支持 DeepSeek-V4.1-Flash 一个模型。Apache-2.0，可免费自托管。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1374) | [GitHub](https://github.com/deepseek-ai/DeepInfer) ![GitHub Repo stars](https://img.shields.io/github/stars/deepseek-ai/DeepInfer?style=social) | 免费 |
 | DwarfStar (ds4) | antirez（Redis 作者）从零用 C 编写的原生推理引擎（MIT）——目标是在消费级硬件上运行少量接近前沿的开源模型：DeepSeek V4/4.1 Flash、V4 Pro、GLM 5.2/5.3 与 Qwen3.8 Flash Next 可装进 96GB 内存的 Mac 或单张 96GB NVIDIA 显卡（激进 2-bit 路由量化）。提供 OpenAI 与 Anthropic 兼容 API，Claude Code、Codex、opencode、Zed 直接指向本地即可免 API 费用跑近前沿模型；内置编程智能体与磁盘 KV 缓存，支持跨机器分层拆分运行放不下的模型。非通用 GGUF 加载器，仅支持其适配的模型。 | [GitHub](https://github.com/antirez/ds4) ![GitHub Repo stars](https://img.shields.io/github/stars/antirez/ds4?style=social) | 免费 |
 | AirLLM | 通过逐层加载大幅降低大语言模型推理显存占用的 Python 库，可在 4GB 显存上运行 70B 模型、8GB 上运行 405B 模型、约 12GB 上运行 671B 的 DeepSeek-V3。支持 4 位/8 位量化，并通过统一的 AutoModel 接口支持众多开源模型。 | [GitHub](https://github.com/lyogavin/airllm) ![GitHub Repo stars](https://img.shields.io/github/stars/lyogavin/airllm?style=social) | 免费 |
+| Kapitsa | 面向 Apple 芯片 Mac 的原生 C++ 大模型推理引擎（Apache-2.0）：手写 Metal 内核并调用神经网络引擎（Neural Engine），不依赖 MLX 或 llama.cpp 运行时。提供 OpenAI 与 Anthropic 兼容 API，一条命令即可让编程智能体跑在本地模型上（`kapitsa claude`，也支持 opencode、Codex 与 pi）。使用 KFlash 解码：对草稿模型候选的最优优先树做推测解码，输出与普通解码一致。仅支持 macOS（M1 及以上）；只运行其适配的模型系列（Qwen 3.5/3.6/3.8、NVIDIA Nemotron、Flint、Clover），非通用 GGUF 加载器。 | [GitHub](https://github.com/nace-ai/kapitsa) ![GitHub Repo stars](https://img.shields.io/github/stars/nace-ai/kapitsa?style=social) | 免费 |
 
 ### 阅读
 | 名称 | 说明 | 链接 | 费用 |
@@ -506,7 +509,6 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 火山引擎TTS| 火山引擎的语音合成| [URL](https://www.volcengine.com/product/tts)|付费|
 | 配音神器 | 有网页端、windows客户端工具，使用比较方便 |[URL](https://peiyinshenqi.club/)|免费/付费|
 | elevenlabs | 文字转语音的服务，提供多种语言。当前旗舰 **Eleven v3** 已全面可用。 | [URL](https://elevenlabs.io/) | 免费/付费 |
-| ChatTTS |ChatTTS是专门为对话场景设计的文本转语音模型，例如LLM助手对话任务。它支持英文和中文两种语言。最大的模型使用了10万小时以上的中英文数据进行训练。官网：https://chattts.com/|[GitHub](https://github.com/2noise/ChatTTS)![GitHub Repo stars](https://img.shields.io/github/stars/2noise/ChatTTS?style=social)|免费|
 |QwenAudio/CosyVoice|阿里开源的TTS模型|[GitHub](https://github.com/QwenAudio/CosyVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice?style=social)|免费|
 | fish-speech | 输入 10 到 30 秒声音样本即可生成高质量 TTS 输出。已归入 Fish Audio 品牌线：开源主线 Fish Audio S2 / S2-Pro，云端 API 旗舰 S2.1 Pro（83 语种）；旧 Fish Speech 1.5 已停止演进。 | [GitHub](https://github.com/fishaudio/fish-speech) ![GitHub Repo stars](https://img.shields.io/github/stars/fishaudio/fish-speech?style=social) | 免费 |
 | open-mmlab/Amphion | 开源音频、音乐和语音生成工具包， 在线使用：https://huggingface.co/amphion<br> 文章介绍：机器之心：[霉霉演唱《稻香》，国内团队的Amphion音频生成火了](https://mp.weixin.qq.com/s/2oR7tu-ltnXnZqNCi-unlA) | [GitHub](https://github.com/open-mmlab/Amphion) ![GitHub Repo stars](https://img.shields.io/github/stars/open-mmlab/Amphion?style=social) | 免费 |
@@ -526,7 +528,6 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 |shazam|下载Shazam app可以进行音乐识别，识别速度挺快的|[URL](https://www.shazam.com/)|免费|
-| Seamless | 可以实时翻译100多种语言，延迟不到2秒钟，说话者仍在讲话时就开始翻译。Seamless翻译不仅仅是文字上的转换，还能保持说话者的情感和语气、语调等，使得翻译后的语音更加自然和真实。Seamless模型统一了SeamlessExpressive、SeamlessStreaming和SeamlessM4T v2的功能。旨在实现多语言、表达性和流畅的语音翻译。<br>注意：官方自 2024 年 11 月起已停止开发，依赖的 fairseq2 0.2.x 在 Python 3.12+ 上无法安装。在线体验[Demo地址](https://seamless.metademolab.com/expressive?utm_source=metaai&utm_medium=web&utm_campaign=fair10&utm_content=blog) | [GitHub](https://github.com/facebookresearch/seamless_communication) ![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/seamless_communication?style=social) | 免费 |
 |VibeVoice| 微软开源的语音 AI 框架（2025 年 9 月起 TTS 代码已移除，当前主线为 ASR）。ASR 支持 60 分钟长音频、说话人分离和 50+ 语言。|[GitHub](https://github.com/microsoft/VibeVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/VibeVoice?style=social)|免费|
 |Voicebox| 开源、本地优先的 AI 语音工作室：集成声音克隆、语音生成、Whisper 听写转录和本地 LLM 润色，内置 MCP 服务器供 Claude Code、Cursor 调用，数据全部留在本地。|[GitHub](https://github.com/jamiepine/voicebox) ![GitHub Repo stars](https://img.shields.io/github/stars/jamiepine/voicebox?style=social)|免费|
 |VoiceStudio| 开源、本地优先的 AI 语音工作台：聚合 16 个 TTS / 11 个 ASR 引擎，支持零样本语音克隆、视频配音与有声书制作，兼容 OpenAI 音频 API 并内置 MCP 服务器。注意：AGPL-3.0 协议，默认权重为非商用许可，输出带 AudioSeal 水印，官方自述 beta 阶段。| [GitHub](https://github.com/debpalash/VoiceStudio) ![GitHub Repo stars](https://img.shields.io/github/stars/debpalash/VoiceStudio?style=social) | 免费 |

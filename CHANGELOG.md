@@ -2,7 +2,18 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## December 2026
+- Added Open WebUI and Langfuse to General LLM Applications
+- Added Unsloth to LLM training platform: open-source fast LLM fine-tuning library, replacing the removed FastChat
+- Removed ChatGLM2-6B from Open Source LLMs (CN only): unmaintained since June 2024, superseded by GLM-5.3-Flash
+- Removed lm-sys/FastChat from LLM training platform: no releases since February 2024
+- Removed ChatTTS from Text to Speech (TTS): unmaintained, superseded by IndexTTS
+- Removed Seamless from Speech Processing & Translation: official development stopped in November 2024
+- Added TestMu AI Test Manager to Code Review & Development Utilities
+- Removed dbForge AI Assistant from Code Review & Development Utilities
+
 ## November 2026
+- Added CLI Printing Press to Code Review & Development Utilities
 - Added vLLM to LLM Inference & Deployment, plus EN/CN deep-dive discussions
 - Added SGLang to LLM Inference & Deployment, plus EN/CN deep-dive discussions
 - Added AlphaSift to AI Finance & Quant Investment
@@ -12,6 +23,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 - Updated Gemini for Gemini 4 Carbon's general availability and #2 Artificial Analysis ranking (Nov 11, 2026)
 - Added AIHOT to AI News & Information (CN only)
 - Added Orchestrator to Agent Workspaces & Collaboration
+- Added Kapitsa to LLM Inference & Deployment: native C++ LLM inference engine for Apple silicon (Metal and the Neural Engine)
 - Added Gemini Omni to Video Creation, plus EN/CN deep-dive discussions
 - Added 豆包工作 to 语音合成 TTS (CN only, no English release): generates voiceover audio inside PPT / video workflows
 - Added Grok Bot (SpaceXAI's always-on cloud-computer AI agent) to AI Agent
